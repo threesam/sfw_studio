@@ -5,6 +5,7 @@
   "main": "package.json",
   "license": "UNLICENSED",
   "scripts": {
+    "test": "node --test test/*.test.mjs",
     "dev": "sanity dev",
     "start": "sanity start",
     "build": "sanity build",

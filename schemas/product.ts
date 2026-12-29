@@ -78,7 +78,7 @@ export default defineType({
     prepare({title, variants}) {
       return {
         title,
-        media: variants[0].image,
+        media: variants?.[0]?.image,
       }
     },
   },
