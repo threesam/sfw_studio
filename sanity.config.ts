@@ -1,5 +1,5 @@
 import {defineConfig} from 'sanity'
-import {deskTool} from 'sanity/desk'
+import {structureTool} from 'sanity/structure'
 import {visionTool} from '@sanity/vision'
 import {schemaTypes} from './schemas'
 import {codeInput} from '@sanity/code-input'
@@ -11,7 +11,8 @@ export default defineConfig({
   projectId: '4yxngtwt',
   dataset: 'production',
 
-  plugins: [deskTool(), visionTool(), codeInput()],
+  // Keep existing links to documents under /desk.
+  plugins: [structureTool({name: 'desk'}), visionTool(), codeInput()],
 
   schema: {
     types: schemaTypes,
